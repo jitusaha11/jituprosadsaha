@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Responsive Pricing Comparison</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="pricing-page">
+    <section class="pricing-section" aria-labelledby="pricing-title">
+      <div class="pricing-section__header">
+        <p class="pricing-section__eyebrow">Pricing Comparison</p>
+        <h1 id="pricing-title">Choose the plan that fits your workflow.</h1>
+        <p class="pricing-section__description">
+          Compare limits, support levels, and rollout features in one polished section designed to stay readable across desktop and mobile screens.
+        </p>
+      </div>
+
+      <div class="pricing-section__grid" aria-label="Pricing plans">
+        <article class="pricing-card">
+          <div class="pricing-card__top">
+            <div>
+              <p class="pricing-card__label">Starter</p>
+              <p class="pricing-card__price">$12<span>/month</span></p>
+            </div>
+            <span class="pricing-card__audience">For personal projects</span>
+          </div>
+          <p class="pricing-card__description">A lightweight plan for individuals who need polished essentials without extra complexity.</p>
+          <ul class="pricing-card__features">
+            <li><span>Projects</span><strong>3 active</strong></li>
+            <li><span>Storage</span><strong>10 GB</strong></li>
+            <li><span>Support</span><strong>Email</strong></li>
+            <li><span>Team seats</span><strong>1 seat</strong></li>
+          </ul>
+          <a class="pricing-card__cta pricing-card__cta--secondary" href="#">Start Starter</a>
+        </article>
+
+        <article class="pricing-card pricing-card--featured">
+          <div class="pricing-card__top">
+            <div>
+              <div class="pricing-card__title-row">
+                <p class="pricing-card__label">Pro</p>
+                <span class="pricing-card__badge">Most Popular</span>
+              </div>
+              <p class="pricing-card__price">$29<span>/month</span></p>
+            </div>
+            <span class="pricing-card__audience">For growing teams</span>
+          </div>
+          <p class="pricing-card__description">A balanced option with richer collaboration, faster support, and stronger visibility for active delivery work.</p>
+          <ul class="pricing-card__features">
+            <li><span>Projects</span><strong>Unlimited</strong></li>
+            <li><span>Storage</span><strong>250 GB</strong></li>
+            <li><span>Support</span><strong>Priority</strong></li>
+            <li><span>Team seats</span><strong>5 seats</strong></li>
+          </ul>
+          <a class="pricing-card__cta" href="#">Choose Pro</a>
+        </article>
+
+        <article class="pricing-card">
+          <div class="pricing-card__top">
+            <div>
+              <p class="pricing-card__label">Enterprise</p>
+              <p class="pricing-card__price">Custom<span>/contact us</span></p>
+            </div>
+            <span class="pricing-card__audience">For large organizations</span>
+          </div>
+          <p class="pricing-card__description">Built for teams that need governance, rollout controls, and dedicated support for larger deployments.</p>
+          <ul class="pricing-card__features">
+            <li><span>Projects</span><strong>Unlimited</strong></li>
+            <li><span>Storage</span><strong>Custom</strong></li>
+            <li><span>Support</span><strong>Dedicated</strong></li>
+            <li><span>Team seats</span><strong>Unlimited</strong></li>
+          </ul>
+          <a class="pricing-card__cta pricing-card__cta--secondary" href="#">Talk to Sales</a>
+        </article>
+      </div>
+    </section>
+  </main>
+</body>
+</html>
