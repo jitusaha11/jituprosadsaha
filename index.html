@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Responsive Timeline</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="timeline-page">
+    <section class="timeline-section" aria-labelledby="timeline-title">
+      <div class="timeline-section__header">
+        <p class="timeline-section__eyebrow">Project Timeline</p>
+        <h1 id="timeline-title">Track milestones from discovery to launch.</h1>
+        <p class="timeline-section__description">
+          A responsive HTML and CSS timeline for events, milestones, and project steps. The layout alternates on larger screens and condenses into a clean single-column rail on mobile.
+        </p>
+      </div>
+
+      <ol class="timeline-section__list" aria-label="Project milestones">
+        <li class="timeline-section__item">
+          <article class="timeline-card">
+            <div class="timeline-card__meta">
+              <span class="timeline-card__step">Step 01</span>
+              <span class="timeline-card__tag">Discover</span>
+            </div>
+            <h2>Define the direction</h2>
+            <p>Clarify goals, user needs, and success metrics before implementation begins.</p>
+          </article>
+        </li>
+        <li class="timeline-section__item">
+          <article class="timeline-card">
+            <div class="timeline-card__meta">
+              <span class="timeline-card__step">Step 02</span>
+              <span class="timeline-card__tag">Plan</span>
+            </div>
+            <h2>Map the execution</h2>
+            <p>Break the work into milestones, assign ownership, and shape a dependable delivery path.</p>
+          </article>
+        </li>
+        <li class="timeline-section__item">
+          <article class="timeline-card">
+            <div class="timeline-card__meta">
+              <span class="timeline-card__step">Step 03</span>
+              <span class="timeline-card__tag">Build</span>
+            </div>
+            <h2>Create the experience</h2>
+            <p>Implement the UI with responsive layouts, polished spacing, and accessible structure.</p>
+          </article>
+        </li>
+        <li class="timeline-section__item">
+          <article class="timeline-card">
+            <div class="timeline-card__meta">
+              <span class="timeline-card__step">Step 04</span>
+              <span class="timeline-card__tag">Launch</span>
+            </div>
+            <h2>Review and release</h2>
+            <p>Validate quality, finalize handoff notes, and move confidently into release.</p>
+          </article>
+        </li>
+      </ol>
+    </section>
+  </main>
+</body>
+</html>
